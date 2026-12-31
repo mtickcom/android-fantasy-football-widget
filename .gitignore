@@ -1,0 +1,8 @@
+# Written by the widget checker
+index.html
+preview.json
+*.svg
+start.js
+kept/
+.rounds.json
+.new

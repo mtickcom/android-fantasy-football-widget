@@ -1,0 +1,7 @@
+{"level": 3, "use": "personal", "core": "for each league: league name, my score and projected points, rival's name, score and projected points; scroll between matchups", "asked": "none", "theme": "football", "manner": null, "play": false, "build": "news",
+"ideas": [
+{"name": "Field score rows", "body": "list, each row a football-field band with two team lines", "move": "colors", "holds": "score large, projection soft under it, leader in accent", "own": true, "ground": "#0F5132 #0B3D26 #F2C14E #FFFFFF", "rows": "league name, then me and rival, score and projection right", "fit": 5},
+{"name": "Versus split rows", "body": "list, two columns me against rival with a small football between", "move": "split", "holds": "left mine, right rival", "rows": "names over big scores over projections", "fit": 4},
+{"name": "Win share bars", "body": "list with a bar of projected share", "move": "bars", "holds": "bar is my share of projected points", "rows": "names, scores, bar", "fit": 3},
+{"name": "Plain scoreboard", "body": "list of type only on one box per league", "move": "digits", "holds": "digits are scores", "rows": "two lines per matchup", "fit": 3, "calm": true}
+]}
