@@ -271,6 +271,58 @@ playoffs(L,lt){
   if(L(2,.01)){ scribble(1340,756,360,66,L(2,.6),C.red,11); tag('LIONS YEAR?!',560,780,L(2,.5,.7),{bg:C.yel,color:C.ink,size:60,rot:-.05}); }
   source('Records entering Week 17. Sources: Yahoo Sports, Bleacher Report');
 },
+raceafc(L,lt){
+  chapter('6','THE RACE: AFC',L(0,.4));
+  hi('WHO GETS IN?',950,210,120,L(0,.6));
+  if(!L(3,.01)){
+    if(!L(1,.01)){ for(let i=0;i<7;i++) card(410+i*180,560,150,200,L(0,.4,.5+i*.2),C.ink,()=>text('?',0,8,140,{color:C.yel}),(i%2-.5)*.08); tag('7 SPOTS LEFT',950,780,L(0,.5,2),{bg:C.red,size:54}); }
+    else {
+      card(540,590,700,480,L(1,.5),'#e8601a',()=>{ text('BENGALS',0,-160,110,{color:C.white}); text('10-5',0,-60,60,{color:C.yel}); text('beat the RAVENS',0,60,64,{color:C.white}); text('= division winners',0,150,44,{fam:'Inter',wt:800,color:C.white}); },-.02);
+      if(L(2,.01)) card(1360,590,700,480,L(2,.5),'#c8102e',()=>{ text('CHIEFS',0,-160,110,{color:C.white}); text('10-5',0,-60,60,{color:C.yel}); text('beat the CHARGERS',0,60,64,{color:C.white}); text('= in the playoffs',0,150,44,{fam:'Inter',wt:800,color:C.white}); },.02);
+    }
+  } else {
+    [['STEELERS','8-6-1','#1b1b1b'],['PATRIOTS','8-7','#10305a'],['BROWNS','8-7','#4a2a14']].forEach((d,i)=>card(420+i*530,500,460,300,L(3,.5,.6+i*.7),d[2],()=>{ text(d[0],0,-40,92,{color:C.white}); text(d[1],0,75,70,{color:C.yel}); },(i-1)*.03));
+    for(let i=0;i<2;i++){ const X=690+i*520, p=L(3,.4,.2+i*.2); cut(X,745,p,()=>{ x.rect(-60,-110,22,200); x.rect(-60,0,130,24); x.rect(48,0,22,90); },'#a9702f',{id:70+i,border:10}); }
+    if(L(4,.01)){ tag('WIN...',420,740,L(4,.4),{bg:C.yel,color:C.ink,size:56,rot:-.06}); tag('...AND HOPE',1480,740,L(4,.4,1),{bg:C.red,size:56,rot:.06}); }
+  }
+  source('Week 17 scenarios. Sources: NFL.com, ESPN, Sports Illustrated');
+},
+racenfc(L,lt){
+  chapter('6','THE RACE: NFC',L(0,.4));
+  if(!L(1,.01)){
+    hi('NFC EAST SHOWDOWN',950,210,110,L(0,.6));
+    card(550,560,640,420,L(0,.5,.5),'#0b2265',()=>{ text('GIANTS',0,-90,130,{color:C.white}); text('8-6-1',0,30,66,{color:C.yel}); text('need a WIN',0,130,56,{color:C.white}); },-.02);
+    text('+',950,560,180,{color:C.red});
+    card(1350,560,640,420,L(0,.5,3),'#5a1414',()=>{ text('WASHINGTON',0,-90,110,{color:C.white}); text('7-7-1',0,30,66,{color:'#ffb612'}); text('to LOSE',0,130,56,{color:C.white}); },.02);
+  } else if(!L(2,.01)){
+    hi('WIN AND YOU\u2019RE IN',950,210,110,L(1,.5));
+    const row=(y,a,b,col,p)=>card(950,y,1300,200,p,col,()=>{ text(a,-420,6,100,{color:C.white}); text('beat',0,6,50,{fam:'Inter',wt:800,color:'#ffffffbb'}); text(b,420,6,100,{color:C.white}); });
+    row(440,'VIKINGS','JETS','#4f2683',L(1,.5,.2)); row(690,'SEAHAWKS','PANTHERS','#002244',L(1,.5,2.8));
+  } else {
+    hi('WAITING FOR A SLIP',950,210,110,L(2,.5));
+    card(550,540,640,380,L(2,.5,.2),'#003594',()=>{ text('RAMS',0,-40,150,{color:'#ffd100'}); text('8-7',0,100,70,{color:C.white}); },-.03);
+    card(1350,540,640,380,L(2,.5,.6),'#24563a',()=>{ text('PACKERS',0,-40,140,{color:'#ffcf33'}); text('8-7',0,100,70,{color:C.white}); },.03);
+    if(L(2,.01,3.2)){ scribble(1350,540,370,230,L(2,.7,3.2)); tag('SEATTLE WIN = PACKERS OUT',1350,815,L(2,.4,3.4),{bg:C.red,size:36}); }
+  }
+  source('Week 17 scenarios. Sources: NFL.com, ESPN, Bleacher Report');
+},
+north(L,lt){
+  chapter('6','THE BIG ONE',L(0,.4));
+  hi('WINNER TAKES THE NORTH',950,210,110,L(0,.5,.2));
+  const k=L(2,3,.2), shake=Math.sin(lt*9)*6;
+  if(!L(2,.01)){
+    card(500,560,640,420,L(0,.5,.4),'#0b162a',()=>{ text('BEARS',0,-50,160,{color:'#e8601a'}); text('12-3',0,110,90,{color:C.white}); },-.03);
+    card(1400,560,640,420,L(0,.5,.9),'#0076b6',()=>{ text('LIONS',0,-50,160,{color:C.white}); text('12-3',0,110,90,{color:'#dfe3e6'}); },.03);
+    cut(950,560,L(0,.5,1.3),circ(105),C.yel,{id:88,inner:()=>text('VS',0,8,120)});
+    if(L(1,.01)) tag('unless it\u2019s a tie!',950,815,L(1,.4),{size:42,rot:-.02});
+  } else {
+    card(950,560,1500,460,L(2,.4),'#3a3a3e',()=>{ x.strokeStyle='#ffffff99'; x.lineWidth=8; x.setLineDash([40,30]); x.beginPath(); x.moveTo(-750,0); x.lineTo(750,0); x.stroke(); x.setLineDash([]);
+      for(let r=0;r<16;r++) for(let c=0;c<2;c++){ x.fillStyle=(r+c)%2?C.ink:C.white; x.fillRect(620+c*30,-230+r*29,30,29); } });
+    const car=(y,col,off,label)=>{ const X=lerp(330,1430,k)+off; x.save(); x.translate(X,y); x.rotate(Math.PI/2); f1car(0,0,1,col,2); x.restore(); tag(label,X-190,y,1,{bg:col,size:36}); };
+    car(450,'#e8601a',shake*4,'BEARS'); car(670,'#0076b6',-shake*4,'LIONS');
+    tag('LAST LAP!',950,850,L(2,.4,1),{bg:C.yel,color:C.ink,size:46,rot:.03});
+  }
+},
 outro(L,lt){
   if(!L(1,.01)){
     chapter('7','FINISH LINE',L(0,.4));

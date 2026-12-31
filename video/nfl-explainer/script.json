@@ -1,61 +1,147 @@
 [
-["hook",[
-"A Formula 1 grid has twenty-two cars.",
-"An American football play has twenty-two players. Eleven against eleven.",
-"This is the NFL: the rules, the legends, and the drama. Let's go!"]],
-["field",[
-"The field is one hundred yards long, with an end zone at each end.",
-"Your goal is to carry or throw the ball into the other team's end zone."]],
-["downs",[
-"You get four tries, called downs, to move the ball ten yards.",
-"Make it, and you get four brand new tries.",
-"Miss it, and the other team gets the ball. Often, teams give up early and kick it far away. That's a punt."]],
-["score",[
-"Reach the end zone and it's a touchdown: six points.",
-"Then you get a bonus: kick it for one, or run it in again for two.",
-"Kick it through the tall yellow posts for three. Tackle the other team in their own end zone for two."]],
-["roles",[
-"The quarterback is like the driver. He throws, and he makes the big choices.",
-"The head coach is the team principal. Coaches even talk to the quarterback by radio.",
-"And timeouts? Think of them like pit stops. You only get three per half, so use them wisely."]],
-["season",[
-"There are thirty-two teams. Each plays seventeen games.",
-"Fourteen make the playoffs. Lose once, and you're out.",
-"The last two meet in the Super Bowl, the biggest game of the year."]],
-["fair",[
-"To keep it fair, the worst team gets to pick the best new players first. That's the draft.",
-"And every team has a spending limit, called the salary cap. F1 fans, it's your cost cap!"]],
-["lore1",[
-"Now, the lore. In 1920, the league was born in a car showroom in Canton, Ohio. Very motorsport.",
-"The first Super Bowl was played in 1967.",
-"The winner's trophy is named after Vince Lombardi, the coach who won the first two."]],
-["lore2",[
-"Tom Brady won seven Super Bowls. That matches Lewis Hamilton's and Michael Schumacher's seven F1 titles.",
-"The Green Bay Packers are owned by their fans.",
-"And the Detroit Lions have never even played in a Super Bowl.",
-"Last February, the Seattle Seahawks beat the New England Patriots, twenty-nine to thirteen."]],
-["dramatitle",[
-"Okay. Now for the drama, as of New Year's Eve, 2026."]],
-["rodgers",[
-"Drama number one. In November, the Pittsburgh Steelers benched their star quarterback, Aaron Rodgers.",
-"Rodgers then went on a talk show and claimed his coach, Mike McCarthy, fell asleep in meetings.",
-"The team cut him. Their president said he backs the coach one hundred percent.",
-"Imagine a driver roasting his team principal on a podcast. He still hasn't joined a new team."]],
-["fumble",[
-"Drama number two: Christmas Day. The Buffalo Bills beat the Denver Broncos, twenty-four to twenty.",
-"Late in the game, a Denver player lost the ball. But a photo seems to show his knee touching the ground first.",
-"If his knee was down, it should not count as a fumble.",
-"The league says the video wasn't clear enough to change the call. F1 fans know how these arguments go."]],
-["mvp",[
-"Drama number three: who is the Most Valuable Player?",
-"San Francisco quarterback Brock Purdy is the favorite, but Buffalo's Josh Allen is closing fast.",
-"Kimi Antonelli already won this year's F1 title. This race is still wide open."]],
-["playoffs",[
-"Going into this week, seven of the fourteen playoff spots are taken.",
-"Buffalo, Jacksonville and Denver. San Francisco, Carolina, Chicago and Detroit.",
-"Yes, Detroit! Could this finally be the Lions' year?"]],
-["outro",[
-"It all ends at Super Bowl sixty-one, near Los Angeles, on Valentine's Day, 2027.",
-"Four downs, ten yards, and lots of drama.",
-"Now you can watch like a pro. Lights out, and away we go!"]]
+ [
+  "hook",
+  [
+   "A Formula 1 grid has twenty-two cars.",
+   "An American football play has twenty-two players. Eleven against eleven.",
+   "This is the NFL: the rules, the legends, and the drama. Let's go!"
+  ]
+ ],
+ [
+  "field",
+  [
+   "The field is one hundred yards long, with an end zone at each end.",
+   "Your goal is to carry or throw the ball into the other team's end zone."
+  ]
+ ],
+ [
+  "downs",
+  [
+   "You get four tries, called downs, to move the ball ten yards.",
+   "Make it, and you get four brand new tries.",
+   "Miss it, and the other team gets the ball. Often, teams give up early and kick it far away. That's a punt."
+  ]
+ ],
+ [
+  "score",
+  [
+   "Reach the end zone and it's a touchdown: six points.",
+   "Then you get a bonus: kick it for one, or run it in again for two.",
+   "Kick it through the tall yellow posts for three. Tackle the other team in their own end zone for two."
+  ]
+ ],
+ [
+  "roles",
+  [
+   "The quarterback is like the driver. He throws, and he makes the big choices.",
+   "The head coach is the team principal. Coaches even talk to the quarterback by radio.",
+   "And timeouts? Think of them like pit stops. You only get three per half, so use them wisely."
+  ]
+ ],
+ [
+  "season",
+  [
+   "There are thirty-two teams. Each plays seventeen games.",
+   "Fourteen make the playoffs. Lose once, and you're out.",
+   "The last two meet in the Super Bowl, the biggest game of the year."
+  ]
+ ],
+ [
+  "fair",
+  [
+   "To keep it fair, the worst team gets to pick the best new players first. That's the draft.",
+   "And every team has a spending limit, called the salary cap. F1 fans, it's your cost cap!"
+  ]
+ ],
+ [
+  "lore1",
+  [
+   "Now, the lore. In 1920, the league was born in a car showroom in Canton, Ohio. Very motorsport.",
+   "The first Super Bowl was played in 1967.",
+   "The winner's trophy is named after Vince Lombardi, the coach who won the first two."
+  ]
+ ],
+ [
+  "lore2",
+  [
+   "Tom Brady won seven Super Bowls. That matches Lewis Hamilton's and Michael Schumacher's seven F1 titles.",
+   "The Green Bay Packers are owned by their fans.",
+   "And the Detroit Lions have never even played in a Super Bowl.",
+   "Last February, the Seattle Seahawks beat the New England Patriots, twenty-nine to thirteen."
+  ]
+ ],
+ [
+  "dramatitle",
+  [
+   "Okay. Now for the drama, as of New Year's Eve, 2026."
+  ]
+ ],
+ [
+  "rodgers",
+  [
+   "Drama number one. In November, the Pittsburgh Steelers benched their star quarterback, Aaron Rodgers.",
+   "Rodgers then went on a talk show and claimed his coach, Mike McCarthy, fell asleep in meetings.",
+   "The team cut him. Their president said he backs the coach one hundred percent.",
+   "Imagine a driver roasting his team principal on a podcast. He still hasn't joined a new team."
+  ]
+ ],
+ [
+  "fumble",
+  [
+   "Drama number two: Christmas Day. The Buffalo Bills beat the Denver Broncos, twenty-four to twenty.",
+   "Late in the game, a Denver player lost the ball. But a photo seems to show his knee touching the ground first.",
+   "If his knee was down, it should not count as a fumble.",
+   "The league says the video wasn't clear enough to change the call. F1 fans know how these arguments go."
+  ]
+ ],
+ [
+  "mvp",
+  [
+   "Drama number three: who is the Most Valuable Player?",
+   "San Francisco quarterback Brock Purdy is the favorite, but Buffalo's Josh Allen is closing fast.",
+   "Kimi Antonelli already won this year's F1 title. This race is still wide open."
+  ]
+ ],
+ [
+  "playoffs",
+  [
+   "Going into this week, seven of the fourteen playoff spots are taken.",
+   "Buffalo, Jacksonville and Denver. San Francisco, Carolina, Chicago and Detroit.",
+   "Yes, Detroit! Could this finally be the Lions' year?"
+  ]
+ ],
+ [
+  "raceafc",
+  [
+   "Now, the fight for the last seven spots. This is a real soap opera.",
+   "In the AFC, Cincinnati wins its division if it beats Baltimore on New Year's Eve.",
+   "Kansas City gets in by beating the Los Angeles Chargers.",
+   "Then it's musical chairs. Pittsburgh, New England and Cleveland are all scrambling.",
+   "Winning might not be enough. They also need other teams to lose."
+  ]
+ ],
+ [
+  "racenfc",
+  [
+   "In the NFC, the New York Giants take their division if they win and Washington loses.",
+   "Minnesota gets in by beating the New York Jets. Seattle, the champions, get in by beating Carolina.",
+   "The Rams and Packers are waiting for someone to slip. If Seattle wins, Green Bay is out."
+  ]
+ ],
+ [
+  "north",
+  [
+   "And the big one: Chicago against Detroit.",
+   "Unless they tie, the winner takes the division.",
+   "It's like two drivers going into the last lap, side by side."
+  ]
+ ],
+ [
+  "outro",
+  [
+   "It all ends at Super Bowl sixty-one, near Los Angeles, on Valentine's Day, 2027.",
+   "Four downs, ten yards, and lots of drama.",
+   "Now you can watch like a pro. Lights out, and away we go!"
+  ]
+ ]
 ]
