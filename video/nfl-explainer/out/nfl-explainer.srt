@@ -1,0 +1,315 @@
+1
+00:00:00,600 --> 00:00:03,096
+A Formula 1 grid has twenty-two cars.
+
+2
+00:00:03,346 --> 00:00:06,305
+An American football play has twenty-two players.
+
+3
+00:00:06,305 --> 00:00:07,634
+Eleven against eleven.
+
+4
+00:00:07,884 --> 00:00:12,172
+This is the NFL: the rules, the legends, and the drama. Let's go!
+
+5
+00:00:12,972 --> 00:00:16,727
+The field is one hundred yards long, with an end zone at each end.
+
+6
+00:00:16,977 --> 00:00:20,966
+Your goal is to carry or throw the ball into the other team's end zone.
+
+7
+00:00:21,766 --> 00:00:25,265
+You get four tries, called downs, to move the ball ten yards.
+
+8
+00:00:25,515 --> 00:00:27,904
+Make it, and you get four brand new tries.
+
+9
+00:00:28,154 --> 00:00:30,764
+Miss it, and the other team gets the ball.
+
+10
+00:00:30,764 --> 00:00:33,748
+Often, teams give up early and kick it far away.
+
+11
+00:00:33,748 --> 00:00:34,618
+That's a punt.
+
+12
+00:00:35,418 --> 00:00:38,490
+Reach the end zone and it's a touchdown: six points.
+
+13
+00:00:38,740 --> 00:00:42,388
+Then you get a bonus: kick it for one, or run it in again for two.
+
+14
+00:00:42,638 --> 00:00:45,331
+Kick it through the tall yellow posts for three.
+
+15
+00:00:45,331 --> 00:00:48,249
+Tackle the other team in their own end zone for two.
+
+16
+00:00:49,049 --> 00:00:51,010
+The quarterback is like the driver.
+
+17
+00:00:51,010 --> 00:00:53,251
+He throws, and he makes the big choices.
+
+18
+00:00:53,501 --> 00:00:55,765
+The head coach is the team principal.
+
+19
+00:00:55,765 --> 00:00:58,579
+Coaches even talk to the quarterback by radio.
+
+20
+00:00:58,829 --> 00:01:01,339
+And timeouts? Think of them like pit stops.
+
+21
+00:01:01,339 --> 00:01:04,141
+You only get three per half, so use them wisely.
+
+22
+00:01:04,941 --> 00:01:08,119
+There are thirty-two teams. Each plays seventeen games.
+
+23
+00:01:08,369 --> 00:01:11,356
+Fourteen make the playoffs. Lose once, and you're out.
+
+24
+00:01:11,606 --> 00:01:15,083
+The last two meet in the Super Bowl, the biggest game of the year.
+
+25
+00:01:15,883 --> 00:01:20,043
+To keep it fair, the worst team gets to pick the best new players first.
+
+26
+00:01:20,043 --> 00:01:21,025
+That's the draft.
+
+27
+00:01:21,275 --> 00:01:25,051
+And every team has a spending limit, called the salary cap.
+
+28
+00:01:25,051 --> 00:01:26,843
+F1 fans, it's your cost cap!
+
+29
+00:01:27,643 --> 00:01:32,888
+Now, the lore. In 1920, the league was born in a car showroom in Canton,
+
+30
+00:01:32,888 --> 00:01:34,491
+Ohio. Very motorsport.
+
+31
+00:01:34,741 --> 00:01:37,770
+The first Super Bowl was played in 1967.
+
+32
+00:01:38,020 --> 00:01:42,287
+The winner's trophy is named after Vince Lombardi, the coach who won the first two.
+
+33
+00:01:43,087 --> 00:01:47,584
+Tom Brady won seven Super Bowls. That matches Lewis Hamilton's and
+
+34
+00:01:47,584 --> 00:01:50,105
+Michael Schumacher's seven F1 titles.
+
+35
+00:01:50,355 --> 00:01:52,702
+The Green Bay Packers are owned by their fans.
+
+36
+00:01:52,952 --> 00:01:56,344
+And the Detroit Lions have never even played in a Super Bowl.
+
+37
+00:01:56,594 --> 00:02:00,583
+Last February, the Seattle Seahawks beat the New England Patriots,
+
+38
+00:02:00,583 --> 00:02:02,034
+twenty-nine to thirteen.
+
+39
+00:02:02,834 --> 00:02:06,759
+Okay. Now for the drama, as of New Year's Eve, 2026.
+
+40
+00:02:07,559 --> 00:02:11,693
+Drama number one. In November, the Pittsburgh Steelers benched their
+
+41
+00:02:11,693 --> 00:02:13,639
+star quarterback, Aaron Rodgers.
+
+42
+00:02:13,889 --> 00:02:17,956
+Rodgers then went on a talk show and claimed his coach, Mike McCarthy,
+
+43
+00:02:17,956 --> 00:02:19,351
+fell asleep in meetings.
+
+44
+00:02:19,601 --> 00:02:23,697
+The team cut him. Their president said he backs the coach one hundred percent.
+
+45
+00:02:23,947 --> 00:02:27,551
+Imagine a driver roasting his team principal on a podcast.
+
+46
+00:02:27,551 --> 00:02:29,664
+He still hasn't joined a new team.
+
+47
+00:02:30,464 --> 00:02:34,674
+Drama number two: Christmas Day. The Buffalo Bills beat the Denver
+
+48
+00:02:34,674 --> 00:02:36,651
+Broncos, twenty-four to twenty.
+
+49
+00:02:36,901 --> 00:02:39,719
+Late in the game, a Denver player lost the ball.
+
+50
+00:02:39,719 --> 00:02:43,301
+But a photo seems to show his knee touching the ground first.
+
+51
+00:02:43,551 --> 00:02:46,388
+If his knee was down, it should not count as a fumble.
+
+52
+00:02:46,638 --> 00:02:50,468
+The league says the video wasn't clear enough to change the call.
+
+53
+00:02:50,468 --> 00:02:52,590
+F1 fans know how these arguments go.
+
+54
+00:02:53,390 --> 00:02:56,441
+Drama number three: who is the Most Valuable Player?
+
+55
+00:02:56,691 --> 00:03:00,981
+San Francisco quarterback Brock Purdy is the favorite, but Buffalo's
+
+56
+00:03:00,981 --> 00:03:02,685
+Josh Allen is closing fast.
+
+57
+00:03:02,935 --> 00:03:06,273
+Kimi Antonelli already won this year's F1 title.
+
+58
+00:03:06,273 --> 00:03:08,290
+This race is still wide open.
+
+59
+00:03:09,090 --> 00:03:12,823
+Going into this week, seven of the fourteen playoff spots are taken.
+
+60
+00:03:13,073 --> 00:03:18,449
+Buffalo, Jacksonville and Denver. San Francisco, Carolina, Chicago and Detroit.
+
+61
+00:03:18,699 --> 00:03:21,707
+Yes, Detroit! Could this finally be the Lions' year?
+
+62
+00:03:22,507 --> 00:03:25,067
+Now, the fight for the last seven spots.
+
+63
+00:03:25,067 --> 00:03:26,731
+This is a real soap opera.
+
+64
+00:03:26,981 --> 00:03:32,037
+In the AFC, Cincinnati wins its division if it beats Baltimore on New Year's Eve.
+
+65
+00:03:32,287 --> 00:03:36,042
+Kansas City gets in by beating the Los Angeles Chargers.
+
+66
+00:03:36,292 --> 00:03:41,092
+Then it's musical chairs. Pittsburgh, New England and Cleveland are all scrambling.
+
+67
+00:03:41,342 --> 00:03:44,862
+Winning might not be enough. They also need other teams to lose.
+
+68
+00:03:45,662 --> 00:03:49,814
+In the NFC, the New York Giants take their division if they win and
+
+69
+00:03:49,814 --> 00:03:50,867
+Washington loses.
+
+70
+00:03:51,117 --> 00:03:54,309
+Minnesota gets in by beating the New York Jets.
+
+71
+00:03:54,309 --> 00:03:57,773
+Seattle, the champions, get in by beating Carolina.
+
+72
+00:03:58,023 --> 00:04:01,337
+The Rams and Packers are waiting for someone to slip.
+
+73
+00:04:01,337 --> 00:04:03,463
+If Seattle wins, Green Bay is out.
+
+74
+00:04:04,263 --> 00:04:06,802
+And the big one: Chicago against Detroit.
+
+75
+00:04:07,052 --> 00:04:09,569
+Unless they tie, the winner takes the division.
+
+76
+00:04:09,819 --> 00:04:13,339
+It's like two drivers going into the last lap, side by side.
+
+77
+00:04:14,139 --> 00:04:20,283
+It all ends at Super Bowl sixty-one, near Los Angeles, on Valentine's Day, 2027.
+
+78
+00:04:20,533 --> 00:04:23,243
+Four downs, ten yards, and lots of drama.
+
+79
+00:04:23,493 --> 00:04:27,013
+Now you can watch like a pro. Lights out, and away we go!
